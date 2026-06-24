@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spectra — Privacy Policy</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1.25rem; line-height: 1.6; color: #1a1a1a; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.1rem; margin-top: 1.75rem; }
+    p, li { font-size: 0.95rem; }
+    ul { padding-left: 1.25rem; }
+    .meta { color: #555; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy — Spectra UI &amp; Stack Inspector</h1>
+  <p class="meta">Last updated: June 24, 2026 · Version 1.2.0</p>
+
+  <p>
+    Spectra (“the Extension”) is a Chrome browser extension that helps you inspect
+    colors, typography, technology stack, and SEO/meta information on websites you visit.
+    This policy explains what information the Extension accesses and how it is handled.
+  </p>
+
+  <h2>Summary</h2>
+  <ul>
+    <li>All inspection happens <strong>locally in your browser</strong>.</li>
+    <li>We do <strong>not</strong> collect, sell, or transmit your browsing data to our servers.</li>
+    <li>The Extension has <strong>no analytics</strong> and <strong>no accounts</strong>.</li>
+  </ul>
+
+  <h2>Information the Extension accesses</h2>
+  <p>When you open Spectra on a page you are viewing, the Extension may read:</p>
+  <ul>
+    <li>DOM styles (colors, fonts, CSS variables)</li>
+    <li>Page meta tags and document title</li>
+    <li>Publicly visible scripts and framework signals on the page</li>
+    <li>HTTP response headers for the main document (e.g. Server, X-Powered-By, CF-Ray)</li>
+    <li>The hostname/URL of the active tab (shown in the popup UI)</li>
+  </ul>
+  <p>
+    This access occurs only when you interact with the Extension (open the popup or rescan).
+    The Extension does not run in the background on pages you are not inspecting.
+  </p>
+
+  <h2>How information is stored</h2>
+  <ul>
+    <li>
+      <strong>Session cache:</strong> The latest scan result for each tab is stored in
+      <code>chrome.storage.session</code> so the popup can reopen quickly. This data is
+      cleared when the browser session ends.
+    </li>
+    <li>
+      <strong>Theme preference:</strong> Your light/dark mode choice is saved in
+      <code>localStorage</code> inside the Extension popup.
+    </li>
+  </ul>
+  <p>No scan data is synced to the cloud or shared with third parties by the Extension.</p>
+
+  <h2>Third-party services</h2>
+  <p>
+    The Stack tab may load technology icons from
+    <a href="https://simpleicons.org/">Simple Icons</a> via
+    <code>cdn.simpleicons.org</code>. Those requests are standard image fetches and do not
+    include page content from the site you are inspecting.
+  </p>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><strong>activeTab</strong> — inspect the page you are currently viewing</li>
+    <li><strong>scripting</strong> — inject a scanner script into the active tab on demand</li>
+    <li><strong>webRequest</strong> — read response headers for stack detection</li>
+    <li><strong>storage</strong> — cache scan results for the current browser session</li>
+    <li><strong>host permissions (&lt;all_urls&gt;)</strong> — allow inspection on any site you choose to analyze</li>
+  </ul>
+
+  <h2>Data sharing</h2>
+  <p>
+    We do not sell, rent, or trade user data. If you use the built-in export/download
+    feature, the file is saved to your device by your browser — we do not receive a copy.
+  </p>
+
+  <h2>Children</h2>
+  <p>The Extension is not directed at children under 13, and we do not knowingly collect personal information from children.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>
+    We may update this policy when the Extension changes. The “Last updated” date at the top
+    will reflect the latest version. Continued use after changes constitutes acceptance of
+    the updated policy.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    Questions about this policy:
+    <a href="mailto:work.talhasaleem1@gmail.com">work.talhasaleem1@gmail.com</a>
+  </p>
+</body>
+</html>
